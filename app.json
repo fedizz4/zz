@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "5f901d90-73ca-4958-87e7-f1bf63951971"
+      }
+    },
+    "android": {
+      "package": "com.fedizz4.zarzistaazimobileapp"
+    }
+  }
+}
